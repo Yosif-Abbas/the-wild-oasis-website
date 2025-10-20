@@ -4,6 +4,8 @@ import SubmitButton from "./SubmitButton";
 function UpdateProfileForm({ guest, children }) {
   const { fullName, email, nationality, nationalID, countryFlag } = guest;
 
+  // !/^[a-zA-Z0-9]{6,12}$/.test(nationalID)
+
   return (
     <form
       className="bg-primary-900 py-8 px-12 text-lg flex gap-6 flex-col"
